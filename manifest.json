@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "config_ports": 5,
+    "error_codes": 71,
+    "gating_sites": "15/15",
+    "grpc_methods": 4,
+    "limits": 11,
+    "peer_message_types": 21,
+    "peer_messages": 28,
+    "resource_charges": 16,
+    "rpc_admin": 23,
+    "rpc_commands": 74
+  },
+  "files_in_sha256sums": 15,
+  "harness_summary": "SUMMARY pass=79 fail=0 untestable=4",
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "primary_digest": "fe7d92726492720147dfaab9cef469a2bbdbaad8c2565b77170272bec0de49cb",
+  "primary_digest_definition": "sha256(SHA256SUMS file)",
+  "upstream": "https://github.com/postfiatorg/postfiatd.git"
+}
